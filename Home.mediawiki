@@ -1,3 +1,5 @@
 Welcome to the lombokShowcase wiki!
 
 ## This is the first line of code
+
+## This is the second line of code
