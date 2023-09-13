@@ -1,7 +1,7 @@
 Welcome to the lombokShowcase wiki!
 
 ## This is the first line of code
-Go to [2nd section](wiki#second-section)
+Go to [2nd section](#second-section)
 Go to [3rd page - 2nd section](3rd-page#third-page-section-two)
 
 The Moon is a relatively large, [terrestrial](https://en.wikipedia.org/wiki/Terrestrial_planet), [planet-like natural satellite](https://en.wikipedia.org/wiki/Planetary-mass_moon), with a diameter about one-quarter of Earth's. It is the largest moon in the Solar System relative to the size of its planet, although [Charon](https://en.wikipedia.org/wiki/Charon_(moon)) is larger relative to the [dwarf planet](https://en.wikipedia.org/wiki/Dwarf_planet) [Pluto](https://en.wikipedia.org/wiki/Pluto).[[171]](https://en.wikipedia.org/wiki/Earth#cite_note-182)[[172]](https://en.wikipedia.org/wiki/Earth#cite_note-183) The natural satellites of other planets are also referred to as "moons", after Earth's.[[173]](https://en.wikipedia.org/wiki/Earth#cite_note-184) The most widely accepted theory of the Moon's origin, the [giant-impact hypothesis](https://en.wikipedia.org/wiki/Giant-impact_hypothesis), states that it formed from the collision of a Mars-size protoplanet called Theia with the early Earth. This hypothesis explains the Moon's relative lack of iron and volatile elements and the fact that its composition is nearly identical to that of Earth's crust.[[41]](https://en.wikipedia.org/wiki/Earth#cite_note-canup_asphaug2001b-45)
